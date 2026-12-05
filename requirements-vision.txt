@@ -1,0 +1,2 @@
+# Optional hand landmark / gesture recognition
+mediapipe>=0.10.14,<0.11

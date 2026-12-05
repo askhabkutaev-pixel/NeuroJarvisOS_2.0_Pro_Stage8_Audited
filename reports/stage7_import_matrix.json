@@ -1,0 +1,125 @@
+{
+  "generated_at_utc": "2026-12-01T16:52:41+00:00",
+  "imported_count": 51,
+  "failed_count": 16,
+  "imported": [
+    "neurojarvis.ai",
+    "neurojarvis.ai.context",
+    "neurojarvis.ai.core",
+    "neurojarvis.ai.ollama_client",
+    "neurojarvis.ai.providers",
+    "neurojarvis.app",
+    "neurojarvis.app.context",
+    "neurojarvis.app.events",
+    "neurojarvis.app.lifecycle",
+    "neurojarvis.app.notifications",
+    "neurojarvis.app.state",
+    "neurojarvis.computer_control",
+    "neurojarvis.computer_control.controller",
+    "neurojarvis.config",
+    "neurojarvis.core",
+    "neurojarvis.core.lifecycle",
+    "neurojarvis.core.logging_setup",
+    "neurojarvis.interface",
+    "neurojarvis.interface.dialogs",
+    "neurojarvis.interface.theme",
+    "neurojarvis.interface.widgets",
+    "neurojarvis.modes",
+    "neurojarvis.modes.assistant",
+    "neurojarvis.modes.assistant.service",
+    "neurojarvis.modes.english",
+    "neurojarvis.modes.english.assessment",
+    "neurojarvis.modes.english.conversation",
+    "neurojarvis.modes.english.grammar",
+    "neurojarvis.modes.english.learning",
+    "neurojarvis.modes.english.scenarios",
+    "neurojarvis.modes.english.service",
+    "neurojarvis.modes.programming",
+    "neurojarvis.modes.programming.curriculum",
+    "neurojarvis.modes.programming.learning",
+    "neurojarvis.modes.programming.runner",
+    "neurojarvis.modes.programming.service",
+    "neurojarvis.resources",
+    "neurojarvis.storage",
+    "neurojarvis.storage.database",
+    "neurojarvis.storage.learning_repository",
+    "neurojarvis.storage.memory_store",
+    "neurojarvis.storage.migrations",
+    "neurojarvis.system",
+    "neurojarvis.system.actions",
+    "neurojarvis.system.monitor",
+    "neurojarvis.system.performance",
+    "neurojarvis.vision",
+    "neurojarvis.voice",
+    "neurojarvis.voice.devices",
+    "neurojarvis.voice.providers",
+    "neurojarvis.voice.speech_queue"
+  ],
+  "failures": [
+    {
+      "module": "neurojarvis.__main__",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.ai.workers",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.entrypoint",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.dialogs.settings_dialog",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.dialogs.tools_dialog",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.main_window",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.mode_workspaces",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.neuroos",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.widgets.button_animations",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.widgets.flow_layout",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.widgets.markdown_view",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.widgets.message_bubble",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.interface.widgets.orb",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.system.worker",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.vision.camera_worker",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    },
+    {
+      "module": "neurojarvis.voice.workers",
+      "error": "ModuleNotFoundError: No module named 'PyQt5'"
+    }
+  ],
+  "interpretation": "All failed imports were blocked by missing PyQt5; non-Qt backend modules imported successfully."
+}

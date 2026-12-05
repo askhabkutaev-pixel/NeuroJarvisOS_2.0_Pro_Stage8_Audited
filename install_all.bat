@@ -1,0 +1,13 @@
+@echo off
+chcp 65001 > nul
+echo [1/4] Установка основных библиотек...
+call setup.bat
+echo [2/4] Установка голоса и нейросетевого TTS/STT...
+call setup_voice.bat
+.\.venv\Scripts\python.exe -m pip install edge-tts faster-whisper
+echo [3/4] Установка модулей зрения...
+if exist requirements-vision.txt .\.venv\Scripts\python.exe -m pip install -r requirements-vision.txt
+echo [4/4] Подготовка Docker-песочницы...
+if exist scripts\prepare_python_sandbox.bat call scripts\prepare_python_sandbox.bat
+echo Готово! Теперь запускайте run.bat
+pause

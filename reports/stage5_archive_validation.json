@@ -1,0 +1,63 @@
+{
+  "archive": "/mnt/data/NeuroJarvisOS_Stage5_Completed.zip",
+  "sha256": "803e58581106fdd92b14110d82b98f3a4e5676d26b83faae7e5ec86ad6968fcc",
+  "size_bytes": 285280,
+  "file_count": 121,
+  "zip_testzip": "passed",
+  "fresh_extraction": "passed",
+  "checks_on_extracted_copy": [
+    {
+      "name": "compileall",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "compileall",
+        "-q",
+        "neurojarvis",
+        "main.py",
+        "scripts",
+        "tests"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "name": "pytest",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "........................................................................ [ 70%]\n..............................                                           [100%]\n102 passed in 0.68s\n",
+      "stderr": ""
+    },
+    {
+      "name": "backend_smoke",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "scripts/backend_smoke.py"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "NeuroJarvis backend smoke check: OK\n",
+      "stderr": ""
+    },
+    {
+      "name": "core_imports",
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "-c",
+        "import importlib; mods=['neurojarvis.config','neurojarvis.system.performance','neurojarvis.app.context','neurojarvis.application.mode_router','neurojarvis.storage.database','neurojarvis.modes.programming.service','neurojarvis.modes.programming.runner','neurojarvis.modes.english.service','neurojarvis.ai.core']; [importlib.import_module(m) for m in mods]; print('9 core imports OK')"
+      ],
+      "exit_code": 0,
+      "passed": true,
+      "stdout": "9 core imports OK\n",
+      "stderr": ""
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "generated_at_utc": "2026-12-01T16:52:00Z",
+  "pytest": {
+    "command": "python -m pytest -q",
+    "exit_code": 0,
+    "passed": 117,
+    "failed": 0,
+    "duration_seconds": 0.85
+  },
+  "compileall": {
+    "command": "python -m compileall -q neurojarvis main.py scripts tests",
+    "passed": true
+  },
+  "backend_smoke": {
+    "command": "python scripts/backend_smoke.py",
+    "passed": true,
+    "output": "NeuroJarvis backend smoke check: OK"
+  },
+  "backend_acceptance": {
+    "command": "python scripts/stage6_acceptance.py",
+    "exit_code": 1,
+    "overall_passed": false,
+    "checks": {
+      "shared_mode_routing": {
+        "passed": true,
+        "route_modes": [
+          "assistant",
+          "programming",
+          "english"
+        ],
+        "chats_per_mode": {
+          "assistant": 1,
+          "programming": 1,
+          "english": 1
+        },
+        "same_ai_core": true,
+        "same_chat_store": true,
+        "active_mode_after_switches": "english"
+      },
+      "programming_real_sandbox": {
+        "available": false,
+        "reason": "Docker CLI не найден. Установите Docker Desktop с Linux container engine.",
+        "passed": false
+      },
+      "programming_learning_flow_test_double": {
+        "passed": true,
+        "lesson_count": 8,
+        "task_count_in_first_lesson": 1,
+        "submission_status": "passed",
+        "passed_tests": 3,
+        "total_tests": 3,
+        "saved_submissions": 1,
+        "progress_attempts": 1,
+        "runner": "deterministic test double; no student code executed"
+      },
+      "english_learning_flow": {
+        "passed": true,
+        "a1_scenarios": 3,
+        "turns_saved": 1,
+        "corrections": 1,
+        "progress": {
+          "sessions": 1,
+          "turns": 1,
+          "vocabulary_size": 0,
+          "words_due": 0,
+          "exercises": 0,
+          "exercise_attempts": 0,
+          "latest_assessment": null,
+          "course": {
+            "lessons_completed": 0,
+            "lessons_total": 5,
+            "attempts": 0
+          }
+        }
+      },
+      "lifecycle_shutdown": {
+        "passed": true,
+        "failures": []
+      },
+      "learning_progress_persistence": {
+        "passed": true,
+        "programming_attempts": 1,
+        "english_turns": 1,
+        "profile_id": "local"
+      },
+      "optional_runtime": {
+        "PyQt5": false,
+        "cv2": true,
+        "mediapipe": false,
+        "vosk": false,
+        "sounddevice": false,
+        "onnxruntime": false,
+        "psutil": true
+      }
+    },
+    "limitations": [
+      "Programming success-path persistence uses a deterministic runner test double; Docker was unavailable, so real isolated execution was not run.",
+      "This is backend acceptance, not a GUI end-to-end automation test.",
+      "Ollama, camera, microphone, MediaPipe gesture capture and Windows SAPI were not exercised here."
+    ]
+  },
+  "import_sweep": {
+    "imported": 51,
+    "blocked_by_missing_pyqt5": 16,
+    "failures": [
+      {
+        "module": "neurojarvis.__main__",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.ai.workers",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.entrypoint",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.dialogs.settings_dialog",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.dialogs.tools_dialog",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.main_window",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.mode_workspaces",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.neuroos",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.widgets.button_animations",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.widgets.flow_layout",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.widgets.markdown_view",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.widgets.message_bubble",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.interface.widgets.orb",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.system.worker",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.vision.camera_worker",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      },
+      {
+        "module": "neurojarvis.voice.workers",
+        "error": "ModuleNotFoundError: No module named 'PyQt5'"
+      }
+    ]
+  },
+  "benchmark": {
+    "completed": true,
+    "path": "reports/stage7_performance_benchmark.json",
+    "provider": "deterministic in-process benchmark provider (not Ollama)"
+  }
+}

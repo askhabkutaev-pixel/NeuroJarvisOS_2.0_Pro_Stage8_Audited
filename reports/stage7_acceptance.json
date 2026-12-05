@@ -1,0 +1,82 @@
+{
+  "generated_at_utc": "2026-12-01T16:51:36Z",
+  "overall_backend_acceptance_passed": false,
+  "checks": {
+    "shared_mode_routing": {
+      "passed": true,
+      "route_modes": [
+        "assistant",
+        "programming",
+        "english"
+      ],
+      "chats_per_mode": {
+        "assistant": 1,
+        "programming": 1,
+        "english": 1
+      },
+      "same_ai_core": true,
+      "same_chat_store": true,
+      "active_mode_after_switches": "english"
+    },
+    "programming_real_sandbox": {
+      "available": false,
+      "reason": "Docker CLI не найден. Установите Docker Desktop с Linux container engine.",
+      "passed": false
+    },
+    "programming_learning_flow_test_double": {
+      "passed": true,
+      "lesson_count": 8,
+      "task_count_in_first_lesson": 1,
+      "submission_status": "passed",
+      "passed_tests": 3,
+      "total_tests": 3,
+      "saved_submissions": 1,
+      "progress_attempts": 1,
+      "runner": "deterministic test double; no student code executed"
+    },
+    "english_learning_flow": {
+      "passed": true,
+      "a1_scenarios": 3,
+      "turns_saved": 1,
+      "corrections": 1,
+      "progress": {
+        "sessions": 1,
+        "turns": 1,
+        "vocabulary_size": 0,
+        "words_due": 0,
+        "exercises": 0,
+        "exercise_attempts": 0,
+        "latest_assessment": null,
+        "course": {
+          "lessons_completed": 0,
+          "lessons_total": 5,
+          "attempts": 0
+        }
+      }
+    },
+    "lifecycle_shutdown": {
+      "passed": true,
+      "failures": []
+    },
+    "learning_progress_persistence": {
+      "passed": true,
+      "programming_attempts": 1,
+      "english_turns": 1,
+      "profile_id": "local"
+    },
+    "optional_runtime": {
+      "PyQt5": false,
+      "cv2": true,
+      "mediapipe": false,
+      "vosk": false,
+      "sounddevice": false,
+      "onnxruntime": false,
+      "psutil": true
+    }
+  },
+  "limitations": [
+    "Programming success-path persistence uses a deterministic runner test double; Docker was unavailable, so real isolated execution was not run.",
+    "This is backend acceptance, not a GUI end-to-end automation test.",
+    "Ollama, camera, microphone, MediaPipe gesture capture and Windows SAPI were not exercised here."
+  ]
+}

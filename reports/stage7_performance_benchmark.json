@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "generated_at_utc": "2026-12-01T16:51:42Z",
+  "environment": {
+    "os": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+    "executable": "/opt/pyvenv/bin/python",
+    "cpu": "unknown",
+    "hardware": {
+      "logical_cpu_count": 3,
+      "physical_cpu_count": 3,
+      "total_memory_gb": 5.808811187744141,
+      "available_memory_gb": 4.569988250732422,
+      "screen_width": 0,
+      "screen_height": 0,
+      "gpu_providers": [],
+      "os_name": "Linux",
+      "architecture": "x86_64",
+      "gpu_acceleration_available": false
+    },
+    "auto_profile": "low",
+    "process_rss_bytes_before_benchmark": 100032512
+  },
+  "measurements": {
+    "backend_import_startup": {
+      "samples": 5,
+      "median": 813.402,
+      "p95": 1008.299,
+      "min": 765.199,
+      "max": 1008.299,
+      "unit": "ms"
+    },
+    "process_cpu_time_seconds": 0.83,
+    "process_average_cpu_percent_one_core": 16.09,
+    "benchmark_wall_seconds": 5.158,
+    "process_rss_bytes_after_benchmark": 104902656,
+    "process_rss_delta_bytes": 4870144,
+    "sqlite": {
+      "inserted_messages": 2500,
+      "insert_total_ms": 117.491,
+      "insert_messages_per_second": 21278.27,
+      "history_read": {
+        "samples": 100,
+        "median": 5.375,
+        "p95": 8.77,
+        "min": 4.93,
+        "max": 72.98,
+        "unit": "ms"
+      },
+      "last_read_message_count": 2500,
+      "database_bytes_before_close": 684032
+    },
+    "backend": {
+      "samples": {
+        "python_lessons": {
+          "samples": 5,
+          "median": 0.088,
+          "p95": 0.201,
+          "min": 0.081,
+          "max": 0.201,
+          "unit": "ms"
+        },
+        "python_tasks": {
+          "samples": 5,
+          "median": 0.153,
+          "p95": 0.656,
+          "min": 0.147,
+          "max": 0.656,
+          "unit": "ms"
+        },
+        "english_progress": {
+          "samples": 5,
+          "median": 0.057,
+          "p95": 0.229,
+          "min": 0.049,
+          "max": 0.229,
+          "unit": "ms"
+        },
+        "mode_router_assistant": {
+          "samples": 5,
+          "median": 0.458,
+          "p95": 0.62,
+          "min": 0.252,
+          "max": 0.62,
+          "unit": "ms"
+        }
+      },
+      "lesson_count": 8,
+      "task_count": 8,
+      "provider": "deterministic in-process benchmark provider (not Ollama)"
+    },
+    "ollama": {
+      "status": "not_run",
+      "reason": "Use --ollama to make a real local model request."
+    },
+    "camera": {
+      "status": "not_run",
+      "reason": "Camera is not accessed unless --camera-index is supplied."
+    },
+    "english_vosk": {
+      "status": "not_run",
+      "reason": "Microphone/audio is not accessed unless --audio-file and --vosk-model are supplied."
+    },
+    "gui": {
+      "status": "not_run",
+      "reason": "Use --gui from an active desktop session."
+    }
+  }
+}

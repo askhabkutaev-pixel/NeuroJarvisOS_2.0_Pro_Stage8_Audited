@@ -1,0 +1,15 @@
+# Core application runtime: Windows 11 x64 / CPython 3.12
+PyQt5==5.15.11
+requests>=2.31,<3
+pydantic>=2.7,<3
+psutil>=5.9,<8
+numpy>=1.26,<2.3
+opencv-python>=4.9,<5
+Pillow>=10,<13
+PyAutoGUI>=0.9.54,<1
+PyGetWindow>=0.0.9,<1
+playwright>=1.47,<2
+pyperclip>=1.8,<2
+Markdown>=3.5,<4
+bleach>=6,<7
+Pygments>=2.17,<3
